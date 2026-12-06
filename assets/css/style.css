@@ -14,8 +14,8 @@
   src: url("../fonts/courier-prime-latin-400-italic.woff2") format("woff2"); }
 @font-face { font-family: "Courier Prime"; font-style: normal; font-weight: 700; font-display: swap;
   src: url("../fonts/courier-prime-latin-700-normal.woff2") format("woff2"); }
-@font-face { font-family: "Pinyon Script"; font-style: normal; font-weight: 400; font-display: swap;
-  src: url("../fonts/pinyon-script-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Allison"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("../fonts/allison-latin-400-normal.woff2") format("woff2"); }
 
 :root {
   --papier: #FAFAF7;
@@ -26,7 +26,7 @@
   --argent: #B9BBBD;
 
   --f-titre: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
-  --f-script: "Pinyon Script", "Snell Roundhand", cursive;
+  --f-script: "Allison", "Snell Roundhand", cursive;
   --f-texte: "Courier Prime", "Courier New", monospace;
 
   --cadre: 12px;          /* distance du liseret au bord de l'écran */
@@ -88,7 +88,7 @@ h1, h2, h3 {
   line-height: 1.05;
   margin: 0;
   /* Contraste un peu adouci pour que traits d'union et empattements restent visibles */
-  font-variation-settings: "opsz" 30;
+  font-variation-settings: "opsz" 14;
 }
 
 .titre-page {
@@ -107,8 +107,8 @@ h1, h2, h3 {
 .script {
   font-family: var(--f-script);
   font-weight: 400;
-  font-size: 2.1rem;
-  line-height: 1.1;
+  font-size: 2.7rem;
+  line-height: 1;
 }
 
 .chapo {
@@ -137,7 +137,7 @@ p { margin: 0 0 1em; }
 
 .monogramme {
   font-family: var(--f-titre);
-  font-variation-settings: "opsz" 30;
+  font-variation-settings: "opsz" 14;
   font-style: italic;
   font-size: 1.65rem;
   line-height: 1;
@@ -250,7 +250,7 @@ main { flex: 1; }
   font-weight: 400;
   margin: 0;
   letter-spacing: -0.02em;
-  font-variation-settings: "opsz" 96;
+  font-variation-settings: "opsz" 14;
 }
 .heros__date span { display: block; }
 .heros__date .mois { font-size: 0.78em; letter-spacing: 0; }
@@ -267,8 +267,9 @@ main { flex: 1; }
 }
 .heros__noms h1 {
   font-style: italic;
-  font-size: clamp(2.4rem, 6.5vw, 4.6rem);
-  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  font-size: clamp(2rem, 5.4vw, 3.9rem);
+  letter-spacing: 0;
 }
 .heros__lieu { margin: 0; text-align: right; }
 .heros__compte { color: var(--gris); }
@@ -289,7 +290,7 @@ main { flex: 1; }
 
 .mot { text-align: center; }
 .mot p { text-align: left; }
-.signature { font-family: var(--f-script); font-size: 2.4rem; text-align: right !important; margin-top: 1.5rem; }
+.signature { font-family: var(--f-script); font-size: 3.1rem; text-align: right !important; margin-top: 1.5rem; }
 
 /* ---------- Le week-end en bref ---------- */
 
@@ -369,7 +370,7 @@ main { flex: 1; }
   text-align: center;
   padding: 3rem 1.5rem 4rem;
 }
-.nuit__contenu .script { font-size: 2.4rem; }
+.nuit__contenu .script { font-size: 3.1rem; }
 .nuit__contenu h2 { font-size: clamp(2.6rem, 8vw, 5.2rem); text-transform: uppercase; margin-top: 0.3rem; }
 .nuit__contenu p { max-width: 28rem; margin: 1.2rem auto 0; color: #D9D9D5; }
 
@@ -407,7 +408,7 @@ main { flex: 1; }
 .moment p { margin: 0 0 0.3rem; }
 .moment .lieu { color: var(--gris); }
 .tenue { margin-top: 0.8rem !important; }
-.tenue .script { font-size: 1.7rem; margin-right: 0.4rem; }
+.tenue .script { font-size: 2.2rem; margin-right: 0.4rem; line-height: 1; }
 @media (max-width: 560px) {
   .moment { grid-template-columns: 1fr; }
 }
@@ -483,7 +484,7 @@ main { flex: 1; }
 .appel {
   text-align: center;
 }
-.appel .script { display: block; font-size: 2.6rem; }
+.appel .script { display: block; font-size: 3.3rem; }
 .appel h2 { font-size: clamp(2.2rem, 6vw, 3.6rem); text-transform: uppercase; margin: 0.2rem 0 1rem; }
 .appel p { color: var(--gris); margin-bottom: 2rem; }
 
@@ -517,7 +518,7 @@ html.verrouille body::before { z-index: 60; }
 }
 .porte__carte { max-width: 26rem; width: 100%; }
 .porte .monogramme { font-size: 3.4rem; display: block; margin-bottom: 1.4rem; }
-.porte h1 { font-size: clamp(2rem, 7vw, 2.8rem); font-style: italic; }
+.porte h1 { font-size: clamp(1.7rem, 6vw, 2.4rem); font-style: italic; text-transform: uppercase; }
 .porte .date { font-family: var(--f-titre); text-transform: uppercase; letter-spacing: 0.04em; margin: 0.6rem 0 2.2rem; }
 .porte form { display: grid; gap: 0.8rem; text-align: left; }
 .porte label { font-size: 0.9rem; }
