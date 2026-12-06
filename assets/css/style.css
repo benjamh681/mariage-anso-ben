@@ -277,13 +277,27 @@ main { flex: 1; }
 @media (max-width: 700px) {
   .heros {
     grid-template-columns: 1fr;
-    grid-template-rows: auto auto auto;
+    grid-template-rows: auto auto auto auto;
     text-align: center;
     gap: 2.5rem;
   }
   .heros__date { grid-column: 1; grid-row: 2; font-size: clamp(6rem, 36vw, 11rem); }
   .heros__noms { flex-direction: column; align-items: center; }
   .heros__lieu { text-align: center; }
+}
+
+/* ---------- Illustration du Domaine (dans le héros) ---------- */
+
+.heros__domaine {
+  grid-column: 1;
+  grid-row: 2;
+  align-self: end;
+  margin: 0 0 -0.5rem;
+  max-width: 52rem;
+}
+.heros__domaine img { width: 100%; height: auto; }
+@media (max-width: 700px) {
+  .heros__domaine { grid-column: 1; grid-row: 3; margin: -0.5rem -0.75rem -1rem; max-width: none; }
 }
 
 /* ---------- Mot d'accueil ---------- */
