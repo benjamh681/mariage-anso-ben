@@ -14,8 +14,8 @@
      SHA-256. Pour le changer : voir README.md, section « Mot de passe ».
      Lien magique pour un QR code : https://<site>/?code=<mot de passe>
      ------------------------------------------------------------------ */
-  var EMPREINTE = "e7bbb6a339d0c9a1c6a4dfda73f810273866b4b542dcbf04d12ff9654e221419";
-  var CLE = "ab-acces-2027";
+  var EMPREINTE = "3fd8ff338b9bc15bb2706cc6829a1336bfba9b12f74418d29631f960678a3115";
+  var CLE = "ab-acces-2027-v2";
   var racine = document.documentElement;
 
   function lire() {

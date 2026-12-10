@@ -21,9 +21,9 @@ Styles : `assets/css/style.css`. Scripts : `assets/js/site.js`. Photos : `assets
 
 Le site est protégé par un mot de passe « de courtoisie » : il évite que le site soit lu par n'importe qui, mais le code source reste public sur GitHub. N'y mettez donc rien de vraiment confidentiel (codes, numéros personnels, adresses privées).
 
-Mot de passe provisoire : `colombiers` (majuscules et accents ignorés).
+Le mot de passe n'est pas écrit ici, car ce repo est public : il figure sur le faire-part. Majuscules et accents sont ignorés à la saisie.
 
-Pour le changer, calculer l'empreinte SHA-256 du nouveau mot de passe écrit en minuscules sans accents, puis la coller dans `assets/js/site.js` (constante `EMPREINTE`) :
+Pour le changer, calculer l'empreinte SHA-256 du nouveau mot de passe écrit en minuscules sans accents, puis la coller dans `assets/js/site.js` (constante `EMPREINTE`). Changer aussi la clé `CLE` (et la même clé dans le petit script en tête de chaque page) pour que les visiteurs déjà entrés retapent le nouveau mot de passe :
 
 ```sh
 printf '%s' 'nouveaumotdepasse' | shasum -a 256
@@ -46,4 +46,3 @@ Lien qui ouvre le site sans taper le mot de passe (pratique pour un QR code sur 
 - Lien de la cagnotte ou de la liste
 - Photos (`assets/photos/`)
 - Numéro de contact pour le week-end
-- Mot de passe définitif
