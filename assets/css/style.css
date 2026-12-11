@@ -463,6 +463,14 @@ main { flex: 1; }
 .liste-simple li { margin-bottom: 0.45rem; }
 .liste-simple li::marker { content: "— "; }
 
+/* Venir : un bloc par destination */
+.trajet-vers { border-top: 1px solid var(--encre); margin-top: 2.5rem; padding-top: 0.2rem; }
+.bloc .trajet-vers h3 { margin-top: 1.4rem; margin-bottom: 0.2rem; }
+.trajet-vers__quand { color: var(--gris); font-size: 0.9rem; margin: 0 0 1.4rem; }
+.etiquette { display: block; font-family: var(--f-titre); font-style: italic; font-size: 1.15rem; margin-bottom: 0.15rem; }
+.trajet-vers__lien { margin: 1.4rem 0 2.5rem; }
+.trajet-vers + p { border-top: 1px solid var(--encre); padding-top: 2rem; }
+
 /* ---------- FAQ ---------- */
 
 .faq { max-width: 44rem; margin: 0 auto; border-top: 1px solid var(--encre); }
