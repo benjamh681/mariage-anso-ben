@@ -50,7 +50,7 @@
     porte.className = "porte";
     porte.innerHTML =
       '<div class="porte__carte">' +
-        '<span class="monogramme" aria-hidden="true">A<span class="esperluette">&amp;</span>B</span>' +
+        '<span class="monogramme" aria-hidden="true">AS<span class="esperluette">&amp;</span>B</span>' +
         '<h1>Anne-Sophie &amp; Benjamin</h1>' +
         '<p class="date">12 juin 2027</p>' +
         '<form novalidate>' +
