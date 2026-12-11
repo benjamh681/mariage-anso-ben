@@ -500,7 +500,7 @@ main { flex: 1; }
 }
 .appel .script { display: block; font-size: 3.3rem; }
 .appel h2 { font-size: clamp(2.2rem, 6vw, 3.6rem); text-transform: uppercase; margin: 0.2rem 0 1rem; }
-.appel p { color: var(--gris); margin-bottom: 2rem; }
+.appel p { color: var(--gris); margin: 0 auto 2rem; max-width: 36rem; }
 
 /* ---------- Pied de page ---------- */
 
@@ -560,3 +560,18 @@ html.verrouille body::before { z-index: 60; }
 .photo:has(img) figcaption { display: none; }
 
 .bouton[aria-disabled="true"] { background: transparent; color: var(--gris); border-color: var(--trait); cursor: default; }
+
+/* ---------- Trajets entre deux moments du programme ---------- */
+
+.trajet {
+  margin: 0;
+  padding: 1rem 0 1rem 9rem;
+  border-top: 1px dashed var(--trait);
+  color: var(--gris);
+  font-size: 0.92rem;
+}
+.trajet .script { font-size: 2.1rem; color: var(--encre); margin-right: 0.4rem; line-height: 1; }
+@media (max-width: 560px) { .trajet { padding-left: 0; } }
+
+/* Les ancres ne passent pas sous l'en-tête collant */
+[id] { scroll-margin-top: 6rem; }
