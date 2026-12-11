@@ -447,6 +447,12 @@ main { flex: 1; }
 .lieu-carte .quand { color: var(--gris); font-size: 0.9rem; margin: 0; }
 .lieu-carte h3 { font-size: 1.7rem; margin: 0.3rem 0 0.5rem; }
 .lieu-carte address { font-style: normal; margin-bottom: 1rem; }
+.lieu-carte .garer { border-top: 1px dashed var(--gris); padding-top: 0.9rem; margin: 0 0 1.4rem; }
+.lieu-carte .garer__titre { display: block; font-family: var(--f-titre); font-style: italic; font-size: 1.1rem; margin-bottom: 0.2rem; }
+/* Aligne date, nom, adresse, parking et liens d'une carte à l'autre */
+@supports (grid-template-rows: subgrid) {
+  .lieu-carte { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0.3rem; }
+}
 .lieu-carte .liens { margin-top: auto; display: flex; gap: 1.2rem; flex-wrap: wrap; }
 
 .bloc { max-width: var(--colonne); margin: 0 auto; }
